@@ -1,7 +1,8 @@
 import Link from "next/link";
-import info from "@/data/restaurant.json";
+import { getRestaurant } from "@/lib/restaurant";
 
-export default function Footer() {
+export default async function Footer() {
+    const info = await getRestaurant();
     return (
         <footer className="bg-cedar-dark px-6 py-12 text-center text-sm text-cream/80">
             <p className="text-xl font-semibold text-cream">{info.name}</p>

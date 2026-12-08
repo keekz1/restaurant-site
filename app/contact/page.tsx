@@ -1,6 +1,9 @@
-import info from "@/data/restaurant.json";
+import { getRestaurant } from "@/lib/restaurant";
 
-export default function ContactPage() {
+export const dynamic = "force-dynamic";
+
+export default async function ContactPage() {
+    const info = await getRestaurant();
     return (
         <main className="min-h-screen bg-neutral-950 text-white px-6 py-32">
             <div className="mx-auto max-w-3xl">

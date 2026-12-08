@@ -14,6 +14,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+// Every page reads live data (menu, restaurant details) saved from the admin page.
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "Baity | Lebanese Restaurant",
   description: "Fresh, authentic Lebanese food. View our menu, order online or request catering.",

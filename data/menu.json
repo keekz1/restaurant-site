@@ -7,53 +7,91 @@
         "description": "Crisp mixed salad with toasted flatbread and sumac dressing",
         "price": 6.5,
         "vegetarian": true,
-        "popular": true
+        "popular": true,
+        "allergens": [
+          "gluten"
+        ]
       },
       {
         "name": "Tabbouleh Salad",
         "description": "Fresh parsley, tomato, bulgur wheat, lemon and olive oil",
         "price": 6.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten"
+        ]
       },
       {
         "name": "Lebanese Salad",
         "description": "Tomato, cucumber and onion with lemon and olive oil",
         "price": 6.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": []
       },
       {
         "name": "Falafel & Fattoush Salad",
         "description": "Fattoush topped with crispy falafel",
         "price": 9.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "sesame"
+        ],
+        "allergenNote": "Fried in shared oil with gluten, sesame and milk items."
       },
       {
         "name": "Grilled Halloumi & Fattoush Salad",
         "description": "Fattoush topped with grilled halloumi",
         "price": 10,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ]
       },
       {
         "name": "Shawarma & Fattoush Salad",
         "description": "Fattoush topped with chicken shawarma",
-        "price": 9.5
+        "price": 9.5,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "mustard"
+        ]
       },
       {
         "name": "Taouk & Fattoush Salad",
         "description": "Fattoush topped with grilled chicken breast",
-        "price": 10
+        "price": 10,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "mustard"
+        ]
       },
       {
         "name": "Pickles Salad (Small)",
         "description": "Lebanese pickled turnips, cucumber and chillies",
-        "price": 2.0,
-        "vegetarian": true
+        "price": 2,
+        "vegetarian": true,
+        "allergens": [],
+        "mayContain": [
+          "sulphites"
+        ]
       },
       {
         "name": "Pickles Salad (Large)",
         "description": "Lebanese pickled turnips, cucumber and chillies",
         "price": 3.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [],
+        "mayContain": [
+          "sulphites"
+        ]
       }
     ]
   },
@@ -65,48 +103,79 @@
         "description": "Creamy chickpeas blended with tahini, lemon and garlic",
         "price": 6.5,
         "vegetarian": true,
-        "popular": true
+        "popular": true,
+        "allergens": [
+          "sesame"
+        ]
       },
       {
         "name": "Hommos Beiruty",
         "description": "Hommos with parsley, chilli and garlic",
         "price": 6.8,
         "vegetarian": true,
-        "spicy": true
+        "spicy": true,
+        "allergens": [
+          "sesame"
+        ]
       },
       {
         "name": "Hommos Shawarma",
         "description": "Hommos topped with chicken shawarma",
-        "price": 7.8
+        "price": 7.8,
+        "allergens": [
+          "sesame",
+          "milk"
+        ],
+        "mayContain": [
+          "mustard"
+        ]
       },
       {
         "name": "Hommos Awarma",
         "description": "Hommos topped with spiced lamb and pine nuts",
-        "price": 8.0
+        "price": 8,
+        "allergens": [
+          "sesame"
+        ],
+        "mayContain": [
+          "milk"
+        ],
+        "allergenNote": "Topped or filled with pine nuts (not one of the 14 legal allergens, but tell us if you avoid them)."
       },
       {
         "name": "Moussakaa",
         "description": "Aubergine slow-cooked with chickpeas and tomato",
-        "price": 7.0,
-        "vegetarian": true
+        "price": 7,
+        "vegetarian": true,
+        "allergens": []
       },
       {
         "name": "Moutabal",
         "description": "Smoky aubergine with tahini and lemon",
         "price": 6.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "sesame"
+        ],
+        "mayContain": [
+          "milk"
+        ]
       },
       {
         "name": "Labne",
         "description": "Thick strained yoghurt with olive oil",
         "price": 5.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "milk"
+        ]
       },
       {
         "name": "Warak Inab (Grape Leaves)",
         "description": "Vine leaves stuffed with rice and vegetables",
         "price": 6.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": []
       }
     ]
   },
@@ -117,68 +186,147 @@
         "name": "Sojouk",
         "description": "Spicy Lebanese beef sausage",
         "price": 6.5,
-        "spicy": true
+        "spicy": true,
+        "allergens": [],
+        "mayContain": [
+          "sulphites",
+          "mustard"
+        ]
       },
       {
         "name": "Jawaneh (Chicken Wings)",
         "description": "Chicken wings with garlic and lemon",
-        "price": 6.5
+        "price": 6.5,
+        "allergens": [],
+        "mayContain": [
+          "milk"
+        ]
       },
       {
         "name": "Kibbeh (5 pcs)",
         "description": "Crispy bulgur and lamb shells with a spiced filling",
-        "price": 6.5
+        "price": 6.5,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "milk"
+        ],
+        "allergenNote": "Topped or filled with pine nuts (not one of the 14 legal allergens, but tell us if you avoid them). Fried in shared oil with gluten, sesame and milk items."
       },
       {
         "name": "Arayess Kofta",
         "description": "Flatbread stuffed with spiced minced lamb, grilled until crisp",
-        "price": 7.0
+        "price": 7,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "sesame",
+          "soya"
+        ]
       },
       {
         "name": "Batata Harra",
         "description": "Spicy potatoes with garlic and coriander",
-        "price": 6.0,
+        "price": 6,
         "vegetarian": true,
-        "spicy": true
+        "spicy": true,
+        "allergens": [],
+        "mayContain": [
+          "gluten"
+        ],
+        "allergenNote": "Fried in shared oil with gluten, sesame and milk items."
       },
       {
         "name": "Kallaj Halloumi",
         "description": "Halloumi toasted in thin bread",
-        "price": 7.0,
-        "vegetarian": true
+        "price": 7,
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "sesame"
+        ]
       },
       {
         "name": "Grilled Halloumi Falafel",
         "description": "Grilled halloumi with falafel",
         "price": 6.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "milk",
+          "sesame"
+        ],
+        "mayContain": [
+          "gluten"
+        ],
+        "allergenNote": "Fried in shared oil with gluten, sesame and milk items."
       },
       {
         "name": "Fatayer Spinach (5 pcs)",
         "description": "Pastries filled with spinach, onion and sumac",
         "price": 6.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "milk"
+        ]
       },
       {
         "name": "Cheese Sambousek (5 pcs)",
         "description": "Golden pastries filled with cheese",
         "price": 6.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "eggs"
+        ]
       },
       {
         "name": "Lamb Sambousek (5 pcs)",
         "description": "Golden pastries filled with spiced lamb",
-        "price": 6.5
+        "price": 6.5,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "eggs",
+          "milk"
+        ],
+        "allergenNote": "Topped or filled with pine nuts (not one of the 14 legal allergens, but tell us if you avoid them)."
       },
       {
         "name": "Chicken Sambousek (5 pcs)",
         "description": "Golden pastries filled with spiced chicken",
-        "price": 6.5
+        "price": 6.5,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "eggs",
+          "milk"
+        ]
       },
       {
         "name": "Mixed Sambousek (8 pcs)",
         "description": "A mix of our sambousek",
-        "price": 10
+        "price": 10,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "eggs"
+        ],
+        "allergenNote": "Topped or filled with pine nuts (not one of the 14 legal allergens, but tell us if you avoid them)."
       }
     ]
   },
@@ -189,12 +337,30 @@
         "name": "Beirut Mezza (Veg)",
         "description": "Hummus, moutabal, tabbouleh, warak enab, falafel, cheese sambousek, spinach fatayer and batata harra",
         "price": 8.99,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "sesame",
+          "milk"
+        ],
+        "mayContain": [
+          "eggs"
+        ]
       },
       {
         "name": "Beirut Platter",
         "description": "Hommos, mutabal, tabbouleh, shawarma, kibbeh lahme and sambousek lahme",
-        "price": null
+        "price": null,
+        "allergens": [
+          "gluten",
+          "sesame",
+          "milk"
+        ],
+        "mayContain": [
+          "eggs",
+          "mustard"
+        ],
+        "allergenNote": "Topped or filled with pine nuts (not one of the 14 legal allergens, but tell us if you avoid them)."
       }
     ]
   },
@@ -205,82 +371,160 @@
       {
         "name": "Chicken Shawarma Wrap",
         "description": "Marinated chicken shawarma in Lebanese flatbread",
-        "price": 5.0,
+        "price": 5,
         "meal": 7.5,
-        "popular": true
+        "popular": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "eggs",
+          "mustard"
+        ]
       },
       {
         "name": "Shish Taouk Wrap",
         "description": "Grilled chicken breast",
         "price": 6.5,
-        "meal": 9
+        "meal": 9,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "eggs",
+          "mustard"
+        ]
       },
       {
         "name": "Lahem Kofta Wrap",
         "description": "Minced lamb with finely chopped onion",
         "price": 6.5,
-        "meal": 9
+        "meal": 9,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "eggs"
+        ]
       },
       {
         "name": "Lahem Meshwi Wrap",
         "description": "Grilled lamb cubes",
         "price": 6.5,
-        "meal": 9
+        "meal": 9,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "eggs",
+          "milk"
+        ]
       },
       {
         "name": "Chicken Liver Wrap",
         "description": "Pan-cooked chicken liver",
         "price": 6.5,
-        "meal": 9
+        "meal": 9,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "eggs"
+        ]
       },
       {
         "name": "Soujouk Wrap",
         "description": "Spicy sausage",
         "price": 6.5,
         "meal": 9,
-        "spicy": true
+        "spicy": true,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "eggs",
+          "sulphites",
+          "mustard"
+        ]
       },
       {
         "name": "Falafel Wrap",
         "description": "Crispy falafel",
         "price": 6.5,
         "meal": 9,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "sesame"
+        ],
+        "mayContain": [
+          "eggs"
+        ]
       },
       {
         "name": "Halloumi Cheese Wrap",
         "description": "Grilled halloumi",
         "price": 7.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "eggs"
+        ]
       },
       {
         "name": "Falafel & Halloumi Wrap",
         "description": "Falafel with grilled halloumi",
-        "price": 6.0,
+        "price": 6,
         "meal": 8.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "sesame",
+          "milk"
+        ],
+        "mayContain": [
+          "eggs"
+        ]
       },
       {
         "name": "Batata Harra Wrap",
         "description": "Spicy potatoes",
-        "price": 5.0,
+        "price": 5,
         "meal": 7.5,
         "vegetarian": true,
-        "spicy": true
+        "spicy": true,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "eggs"
+        ]
       },
       {
         "name": "Extra Salad",
         "description": "",
         "price": 0.8,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": []
       },
       {
         "name": "Extra Sauce",
         "description": "",
         "price": 0.8,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [],
+        "mayContain": [
+          "eggs"
+        ],
+        "allergenNote": "Garlic sauce may contain egg."
       }
-    ]
+    ],
+    "allergenNote": "In Lebanese flatbread. Comes with garlic sauce, which may contain egg. Meal deal chips are fried in shared oil."
   },
   {
     "category": "Baity Super Wraps",
@@ -289,31 +533,74 @@
       {
         "name": "Super Chicken Shawarma",
         "description": "",
-        "price": 12
+        "price": 12,
+        "allergens": [
+          "gluten",
+          "milk",
+          "sesame"
+        ],
+        "mayContain": [
+          "eggs",
+          "mustard"
+        ]
       },
       {
         "name": "Super Shish Taouk",
         "description": "",
-        "price": 13
+        "price": 13,
+        "allergens": [
+          "gluten",
+          "milk",
+          "sesame"
+        ],
+        "mayContain": [
+          "eggs",
+          "mustard"
+        ]
       },
       {
         "name": "Super Lahem Kofta",
         "description": "",
-        "price": 13
+        "price": 13,
+        "allergens": [
+          "gluten",
+          "sesame"
+        ],
+        "mayContain": [
+          "eggs",
+          "milk"
+        ]
       },
       {
         "name": "Super Falafel",
         "description": "",
         "price": 12,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "sesame"
+        ],
+        "mayContain": [
+          "eggs",
+          "milk"
+        ]
       },
       {
         "name": "Super Halloumi Cheese",
         "description": "",
         "price": 13,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk",
+          "sesame"
+        ],
+        "mayContain": [
+          "eggs"
+        ]
       }
-    ]
+    ],
+    "allergenNote": "XL wrap with salad, hummus or moutabal dip, chips and sauces. Comes with garlic sauce, which may contain egg."
   },
   {
     "category": "Burgers",
@@ -322,35 +609,86 @@
       {
         "name": "Halloumi Cheese Burger",
         "description": "",
-        "price": 6.0,
+        "price": 6,
         "meal": 8.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "sesame",
+          "eggs",
+          "soya",
+          "mustard"
+        ]
       },
       {
         "name": "Beef Burger",
         "description": "",
-        "price": 6.0,
-        "meal": 8.5
+        "price": 6,
+        "meal": 8.5,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "sesame",
+          "eggs",
+          "milk",
+          "soya",
+          "mustard"
+        ]
       },
       {
         "name": "Chicken Burger",
         "description": "",
-        "price": 6.0,
-        "meal": 8.5
+        "price": 6,
+        "meal": 8.5,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "sesame",
+          "eggs",
+          "milk",
+          "soya",
+          "mustard"
+        ]
       },
       {
         "name": "Hash Brown Burger",
         "description": "",
-        "price": 6.0,
+        "price": 6,
         "meal": 8.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "sesame",
+          "eggs",
+          "milk",
+          "soya",
+          "mustard"
+        ]
       },
       {
         "name": "Burger",
         "description": "",
-        "price": 5.0
+        "price": 5,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "sesame",
+          "eggs",
+          "milk",
+          "soya",
+          "mustard"
+        ]
       }
-    ]
+    ],
+    "allergenNote": "Burger buns and sauces vary by supplier: buns often contain sesame, egg, milk and soya, and burger sauce often contains egg and mustard."
   },
   {
     "category": "Mains",
@@ -360,49 +698,91 @@
         "name": "Mixed Grill",
         "description": "Grilled skewers of seasoned minced lamb, marinated lamb cubes and chicken breast",
         "price": 16.99,
-        "popular": true
+        "popular": true,
+        "allergens": [
+          "milk"
+        ],
+        "mayContain": [
+          "mustard"
+        ]
       },
       {
         "name": "Lahem Meshwe",
         "description": "2 grilled marinated lamb cube skewers",
-        "price": 14.49
+        "price": 14.49,
+        "allergens": [],
+        "mayContain": [
+          "milk"
+        ]
       },
       {
         "name": "Kofta Meshwe",
         "description": "2 grilled skewers of seasoned minced lamb with finely chopped onion",
-        "price": 14.49
+        "price": 14.49,
+        "allergens": [],
+        "mayContain": [
+          "gluten"
+        ]
       },
       {
         "name": "Chicken Shawarma Plate",
         "description": "Roasted thin slices of marinated chicken",
-        "price": 13.5
+        "price": 13.5,
+        "allergens": [
+          "milk"
+        ],
+        "mayContain": [
+          "mustard"
+        ]
       },
       {
         "name": "Shish Taouk Plate",
         "description": "2 grilled chicken breast skewers",
-        "price": 14.5
+        "price": 14.5,
+        "allergens": [
+          "milk"
+        ],
+        "mayContain": [
+          "mustard"
+        ]
       },
       {
         "name": "Jawaneh Meshwe",
         "description": "2 grilled marinated chicken wing skewers",
-        "price": 13.99
+        "price": 13.99,
+        "allergens": [],
+        "mayContain": [
+          "milk"
+        ]
       },
       {
         "name": "Farouj Meshwe",
         "description": "Grilled 1.4 kg boneless whole chicken",
-        "price": 16.99
+        "price": 16.99,
+        "allergens": [],
+        "mayContain": [
+          "milk"
+        ]
       },
       {
         "name": "Farouj Meshwe (Half)",
         "description": "Grilled boneless half of a 1.4 kg chicken",
-        "price": 12.5
+        "price": 12.5,
+        "allergens": [],
+        "mayContain": [
+          "milk"
+        ]
       },
       {
         "name": "Grilled Seabass",
         "description": "Whole grilled seabass",
-        "price": 16.99
+        "price": 16.99,
+        "allergens": [
+          "fish"
+        ]
       }
-    ]
+    ],
+    "allergenNote": "Served with rice (contains gluten and milk) or chips, garnished salad and garlic sauce (may contain egg)."
   },
   {
     "category": "Family Mixed Grill",
@@ -410,12 +790,30 @@
       {
         "name": "Family Mixed Grill Set A",
         "description": "9 skewers: marinated lamb meshwi, kofta and shish taouk (3 of each) with grilled tomato and onion. Served with rice, chips, sauces, flatbread and garnished salad",
-        "price": 49
+        "price": 49,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "eggs",
+          "mustard",
+          "sesame"
+        ]
       },
       {
         "name": "Family Mixed Grill Set B",
         "description": "8 skewers: lamb meshwi, kofta, shish taouk and jawaneh (2 of each), chicken shawarma, grilled tomato and onion, fattoush salad, hommos and moutabal. Served with rice, chips, sauces, flatbread and garnished salad",
-        "price": 69.5
+        "price": 69.5,
+        "allergens": [
+          "gluten",
+          "milk",
+          "sesame"
+        ],
+        "mayContain": [
+          "eggs",
+          "mustard"
+        ]
       }
     ]
   },
@@ -427,117 +825,213 @@
         "name": "Zaatar",
         "description": "Wild thyme, sumac, sesame and olive oil",
         "price": 2.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "sesame"
+        ]
       },
       {
         "name": "Sabanekh",
         "description": "Spinach",
         "price": 2.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten"
+        ]
       },
       {
         "name": "Banadoura & Bassal",
         "description": "Tomato and onion",
         "price": 2.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten"
+        ]
       },
       {
         "name": "Jibne & Zaatar",
         "description": "Cheese and zaatar",
-        "price": 3.0,
-        "vegetarian": true
+        "price": 3,
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk",
+          "sesame"
+        ]
       },
       {
         "name": "Muhamara",
         "description": "Red pepper and walnut paste",
         "price": 2.5,
         "vegetarian": true,
-        "spicy": true
+        "spicy": true,
+        "allergens": [
+          "gluten",
+          "nuts"
+        ],
+        "mayContain": [
+          "sesame"
+        ]
       },
       {
         "name": "Lahem Bel Ajeen",
         "description": "Spiced minced meat",
-        "price": 2.5
+        "price": 2.5,
+        "allergens": [
+          "gluten"
+        ],
+        "allergenNote": "Topped or filled with pine nuts (not one of the 14 legal allergens, but tell us if you avoid them)."
       },
       {
         "name": "Jibne",
         "description": "Cheese",
-        "price": 3.0,
-        "vegetarian": true
+        "price": 3,
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ]
       },
       {
         "name": "Kishik",
         "description": "Fermented yoghurt and bulgur",
-        "price": 3.0,
-        "vegetarian": true
+        "price": 3,
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ]
       },
       {
         "name": "Zaatar Extra",
         "description": "Extra zaatar",
-        "price": 3.0,
-        "vegetarian": true
+        "price": 3,
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "sesame"
+        ]
       },
       {
         "name": "Lahem Kofta",
         "description": "Minced lamb kofta",
-        "price": 4.5
+        "price": 4.5,
+        "allergens": [
+          "gluten"
+        ]
       },
       {
         "name": "Sabanekh & Jibne",
         "description": "Spinach and cheese",
-        "price": 4.0,
-        "vegetarian": true
+        "price": 4,
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ]
       },
       {
         "name": "Muhamara & Jibne",
         "description": "Red pepper paste and cheese",
-        "price": 4.0,
-        "vegetarian": true
+        "price": 4,
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "nuts",
+          "milk"
+        ],
+        "mayContain": [
+          "sesame"
+        ]
       },
       {
         "name": "Lahem Baajen & Jibne",
         "description": "Spiced minced meat and cheese",
-        "price": 4.0
+        "price": 4,
+        "allergens": [
+          "gluten",
+          "milk"
+        ]
       },
       {
         "name": "Pepperoni & Jibne",
         "description": "Pepperoni and cheese",
-        "price": 4.0
+        "price": 4,
+        "allergens": [
+          "gluten",
+          "milk"
+        ]
       },
       {
         "name": "Halloumi Cheese & Black Olives",
         "description": "",
-        "price": 4.0,
-        "vegetarian": true
+        "price": 4,
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ]
       },
       {
         "name": "Sojouk & Jibne",
         "description": "Spicy sausage and cheese",
-        "price": 5.0,
-        "spicy": true
+        "price": 5,
+        "spicy": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "sulphites",
+          "mustard"
+        ]
       },
       {
         "name": "Margherita",
         "description": "Tomato and cheese",
-        "price": 5.0,
-        "vegetarian": true
+        "price": 5,
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ]
       },
       {
         "name": "Lahem Kofta & Jibne",
         "description": "Minced lamb kofta and cheese",
-        "price": 6.0
+        "price": 6,
+        "allergens": [
+          "gluten",
+          "milk"
+        ]
       },
       {
         "name": "Chicken Shawarma & Cheese",
         "description": "",
-        "price": 6.0
+        "price": 6,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "mustard"
+        ]
       },
       {
         "name": "Shish Taaouk",
         "description": "Grilled chicken",
-        "price": 6.0
+        "price": 6,
+        "allergens": [
+          "gluten",
+          "milk"
+        ],
+        "mayContain": [
+          "mustard"
+        ]
       }
-    ]
+    ],
+    "allergenNote": "Baked on our flatbread dough (wheat). Jibne is cheese."
   },
   {
     "category": "Sides",
@@ -545,20 +1039,36 @@
       {
         "name": "French Fries",
         "description": "",
-        "price": 3.0,
-        "vegetarian": true
+        "price": 3,
+        "vegetarian": true,
+        "allergens": [],
+        "mayContain": [
+          "gluten"
+        ],
+        "allergenNote": "Fried in shared oil with gluten, sesame and milk items."
       },
       {
         "name": "Lebanese Flat Bread",
         "description": "",
         "price": 1.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten"
+        ],
+        "mayContain": [
+          "sesame",
+          "soya"
+        ]
       },
       {
         "name": "Vermicelli Rice",
         "description": "Rice with toasted vermicelli",
         "price": 3.99,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [
+          "gluten",
+          "milk"
+        ]
       }
     ]
   },
@@ -569,27 +1079,39 @@
         "name": "Garlic Sauce (Small)",
         "description": "",
         "price": 2.5,
-        "vegetarian": true
+        "vegetarian": true,
+        "allergens": [],
+        "mayContain": [
+          "eggs"
+        ],
+        "allergenNote": "Traditional toum is garlic, oil and lemon, but many kitchens add egg white."
       },
       {
         "name": "Garlic Sauce (Large)",
         "description": "",
-        "price": 5.0,
-        "vegetarian": true
+        "price": 5,
+        "vegetarian": true,
+        "allergens": [],
+        "mayContain": [
+          "eggs"
+        ],
+        "allergenNote": "Traditional toum is garlic, oil and lemon, but many kitchens add egg white."
       },
       {
         "name": "Chilli Sauce (Small)",
         "description": "",
         "price": 2.5,
         "vegetarian": true,
-        "spicy": true
+        "spicy": true,
+        "allergens": []
       },
       {
         "name": "Chilli Sauce (Large)",
         "description": "",
-        "price": 5.0,
+        "price": 5,
         "vegetarian": true,
-        "spicy": true
+        "spicy": true,
+        "allergens": []
       }
     ]
   },

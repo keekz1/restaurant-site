@@ -1,19 +1,19 @@
 "use client";
 
 import { useState } from "react";
-import { ALLERGENS, ALLERGEN_MENU, type AllergenCode, type AllergenDish } from "@/lib/allergens";
+import { ALLERGENS, type AllergenCode, type MenuItem, type MenuSection } from "@/lib/menu-types";
 
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 const shortName = (code: AllergenCode) => ALLERGENS.find((a) => a.code === code)?.short ?? code;
 
-function status(dish: AllergenDish, avoid: AllergenCode[]) {
+function status(dish: MenuItem, avoid: AllergenCode[]) {
     if (avoid.length === 0) return "none";
-    if (dish.contains.some((c) => avoid.includes(c))) return "contains";
-    if ((dish.may ?? []).some((c) => avoid.includes(c))) return "ask";
+    if ((dish.allergens ?? []).some((c) => avoid.includes(c))) return "contains";
+    if ((dish.mayContain ?? []).some((c) => avoid.includes(c))) return "ask";
     return "ok";
 }
 
-export default function AllergenGuide() {
+export default function AllergenGuide({ sections }: { sections: MenuSection[] }) {
     const [avoid, setAvoid] = useState<AllergenCode[]>([]);
 
     const toggle = (code: AllergenCode) =>
@@ -76,7 +76,7 @@ export default function AllergenGuide() {
             {/* Sticky category bar */}
             <nav className="sticky top-[73px] z-40 mt-8 border-y border-ink/10 bg-cream/95 backdrop-blur">
                 <div className="mx-auto flex max-w-5xl gap-3 overflow-x-auto px-6 py-3">
-                    {ALLERGEN_MENU.map((s) => (
+                    {sections.map((s) => (
                         <a
                             key={s.category}
                             href={`#${slug(s.category)}`}
@@ -90,18 +90,18 @@ export default function AllergenGuide() {
 
             {/* Sections */}
             <div className="mx-auto max-w-5xl px-6 pb-24">
-                {ALLERGEN_MENU.map((section) => (
+                {sections.map((section) => (
                     <section key={section.category} id={slug(section.category)} className="scroll-mt-36 pt-14">
                         <h2 className="text-3xl font-bold text-cedar">{section.category}</h2>
                         <div className="mt-3 h-1 w-16 rounded bg-gold" />
-                        {section.note && <p className="mt-4 text-sm text-ink/70">{section.note}</p>}
+                        {section.allergenNote && <p className="mt-4 text-sm text-ink/70">{section.allergenNote}</p>}
 
                         <ul className="mt-6 divide-y divide-ink/10 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-sm">
-                            {section.dishes.map((dish) => {
+                            {section.items.map((dish) => {
                                 const s = status(dish, avoid);
                                 return (
                                     <li
-                                        key={dish.name}
+                                        key={dish.id}
                                         className={`flex flex-col gap-3 p-4 transition md:flex-row md:items-start md:justify-between md:gap-6 ${s === "contains" ? "opacity-40" : ""
                                             }`}
                                     >
@@ -110,7 +110,7 @@ export default function AllergenGuide() {
                                                 {s === "ok" && <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-emerald-600" />}
                                                 <h3 className="font-semibold leading-tight">{dish.name}</h3>
                                             </div>
-                                            {dish.detail && <p className="mt-1 text-sm text-ink/60">{dish.detail}</p>}
+                                            {dish.description && <p className="mt-1 text-sm text-ink/60">{dish.description}</p>}
                                             {s === "contains" && (
                                                 <p className="mt-1 text-xs font-semibold text-spice-dark">Not suitable</p>
                                             )}
@@ -121,12 +121,12 @@ export default function AllergenGuide() {
 
                                         <div className="md:w-3/5">
                                             <div className="flex flex-wrap gap-1.5 md:justify-end">
-                                                {dish.contains.length === 0 && (dish.may ?? []).length === 0 && (
+                                                {(dish.allergens ?? []).length === 0 && (dish.mayContain ?? []).length === 0 && (
                                                     <span className="rounded-full bg-emerald-600/15 px-2.5 py-0.5 text-xs font-semibold text-emerald-800">
                                                         None of the 14
                                                     </span>
                                                 )}
-                                                {dish.contains.map((c) => (
+                                                {(dish.allergens ?? []).map((c) => (
                                                     <span
                                                         key={c}
                                                         className={`rounded-full px-2.5 py-0.5 text-xs font-semibold text-white ${avoid.includes(c) ? "bg-spice-dark ring-2 ring-spice/40" : "bg-spice"
@@ -135,7 +135,7 @@ export default function AllergenGuide() {
                                                         {shortName(c)}
                                                     </span>
                                                 ))}
-                                                {(dish.may ?? []).map((c) => (
+                                                {(dish.mayContain ?? []).map((c) => (
                                                     <span
                                                         key={c}
                                                         className="rounded-full border border-dashed border-gold px-2.5 py-0.5 text-xs font-semibold text-cedar-dark"
@@ -144,7 +144,7 @@ export default function AllergenGuide() {
                                                     </span>
                                                 ))}
                                             </div>
-                                            {dish.note && <p className="mt-2 text-xs text-ink/55 md:text-right">{dish.note}</p>}
+                                            {dish.allergenNote && <p className="mt-2 text-xs text-ink/55 md:text-right">{dish.allergenNote}</p>}
                                         </div>
                                     </li>
                                 );

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import info from "@/data/restaurant.json";
+import { getRestaurant } from "@/lib/restaurant";
 import { getMenu } from "@/lib/menu";
 import Brand from "@/components/Brand";
 
@@ -14,7 +14,7 @@ const highlights = [
 ];
 
 export default async function Home() {
-  const menu = await getMenu();
+  const [menu, info] = await Promise.all([getMenu(), getRestaurant()]);
   const all = menu.flatMap((s) => s.items);
   // Popular dishes first, preferring ones with a photo.
   const rank = (i: (typeof all)[number]) => (i.popular ? 0 : 2) + (i.imageKey ? 0 : 1);
@@ -30,7 +30,7 @@ export default async function Home() {
           className="fade-up mt-6 text-6xl font-bold md:text-8xl"
           style={{ animationDelay: "0.2s" }}
         >
-          <Brand iconClass="h-16 w-16 md:h-24 md:w-24" />
+          <Brand iconClass="h-16 w-16 md:h-24 md:w-24" name={info.name} logo={info.logo} />
         </h1>
 
         <div
