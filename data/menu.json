@@ -1,32 +1,850 @@
 [
-    {
-        "category": "Starters",
-        "items": [
-            {
-                "name": "Hummus",
-                "description": "Creamy chickpea dip with olive oil and warm bread",
-                "price": 6.5
-            },
-            {
-                "name": "Falafel",
-                "description": "Crispy chickpea bites with tahini sauce",
-                "price": 7
-            }
-        ]
-    },
-    {
-        "category": "Mains",
-        "items": [
-            {
-                "name": "Mixed Grill",
-                "description": "Chicken, lamb and kofta with rice and salad",
-                "price": 18
-            },
-            {
-                "name": "Shawarma Plate",
-                "description": "Slow-cooked meat, garlic sauce, pickles and fries",
-                "price": 14
-            }
-        ]
-    }
+  {
+    "category": "Salads",
+    "items": [
+      {
+        "name": "Fattoush Salad",
+        "description": "Crisp mixed salad with toasted flatbread and sumac dressing",
+        "price": 6.5,
+        "vegetarian": true,
+        "popular": true
+      },
+      {
+        "name": "Tabbouleh Salad",
+        "description": "Fresh parsley, tomato, bulgur wheat, lemon and olive oil",
+        "price": 6.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Lebanese Salad",
+        "description": "Tomato, cucumber and onion with lemon and olive oil",
+        "price": 6.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Falafel & Fattoush Salad",
+        "description": "Fattoush topped with crispy falafel",
+        "price": 9.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Grilled Halloumi & Fattoush Salad",
+        "description": "Fattoush topped with grilled halloumi",
+        "price": 10,
+        "vegetarian": true
+      },
+      {
+        "name": "Shawarma & Fattoush Salad",
+        "description": "Fattoush topped with chicken shawarma",
+        "price": 9.5
+      },
+      {
+        "name": "Taouk & Fattoush Salad",
+        "description": "Fattoush topped with grilled chicken breast",
+        "price": 10
+      },
+      {
+        "name": "Pickles Salad (Small)",
+        "description": "Lebanese pickled turnips, cucumber and chillies",
+        "price": 2.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Pickles Salad (Large)",
+        "description": "Lebanese pickled turnips, cucumber and chillies",
+        "price": 3.5,
+        "vegetarian": true
+      }
+    ]
+  },
+  {
+    "category": "Cold Mezza",
+    "items": [
+      {
+        "name": "Hommos",
+        "description": "Creamy chickpeas blended with tahini, lemon and garlic",
+        "price": 6.5,
+        "vegetarian": true,
+        "popular": true
+      },
+      {
+        "name": "Hommos Beiruty",
+        "description": "Hommos with parsley, chilli and garlic",
+        "price": 6.8,
+        "vegetarian": true,
+        "spicy": true
+      },
+      {
+        "name": "Hommos Shawarma",
+        "description": "Hommos topped with chicken shawarma",
+        "price": 7.8
+      },
+      {
+        "name": "Hommos Awarma",
+        "description": "Hommos topped with spiced lamb and pine nuts",
+        "price": 8.0
+      },
+      {
+        "name": "Moussakaa",
+        "description": "Aubergine slow-cooked with chickpeas and tomato",
+        "price": 7.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Moutabal",
+        "description": "Smoky aubergine with tahini and lemon",
+        "price": 6.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Labne",
+        "description": "Thick strained yoghurt with olive oil",
+        "price": 5.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Warak Inab (Grape Leaves)",
+        "description": "Vine leaves stuffed with rice and vegetables",
+        "price": 6.5,
+        "vegetarian": true
+      }
+    ]
+  },
+  {
+    "category": "Hot Mezza",
+    "items": [
+      {
+        "name": "Sojouk",
+        "description": "Spicy Lebanese beef sausage",
+        "price": 6.5,
+        "spicy": true
+      },
+      {
+        "name": "Jawaneh (Chicken Wings)",
+        "description": "Chicken wings with garlic and lemon",
+        "price": 6.5
+      },
+      {
+        "name": "Kibbeh (5 pcs)",
+        "description": "Crispy bulgur and lamb shells with a spiced filling",
+        "price": 6.5
+      },
+      {
+        "name": "Arayess Kofta",
+        "description": "Flatbread stuffed with spiced minced lamb, grilled until crisp",
+        "price": 7.0
+      },
+      {
+        "name": "Batata Harra",
+        "description": "Spicy potatoes with garlic and coriander",
+        "price": 6.0,
+        "vegetarian": true,
+        "spicy": true
+      },
+      {
+        "name": "Kallaj Halloumi",
+        "description": "Halloumi toasted in thin bread",
+        "price": 7.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Grilled Halloumi Falafel",
+        "description": "Grilled halloumi with falafel",
+        "price": 6.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Fatayer Spinach (5 pcs)",
+        "description": "Pastries filled with spinach, onion and sumac",
+        "price": 6.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Cheese Sambousek (5 pcs)",
+        "description": "Golden pastries filled with cheese",
+        "price": 6.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Lamb Sambousek (5 pcs)",
+        "description": "Golden pastries filled with spiced lamb",
+        "price": 6.5
+      },
+      {
+        "name": "Chicken Sambousek (5 pcs)",
+        "description": "Golden pastries filled with spiced chicken",
+        "price": 6.5
+      },
+      {
+        "name": "Mixed Sambousek (8 pcs)",
+        "description": "A mix of our sambousek",
+        "price": 10
+      }
+    ]
+  },
+  {
+    "category": "Mezza Platters",
+    "items": [
+      {
+        "name": "Beirut Mezza (Veg)",
+        "description": "Hummus, moutabal, tabbouleh, warak enab, falafel, cheese sambousek, spinach fatayer and batata harra",
+        "price": 8.99,
+        "vegetarian": true
+      },
+      {
+        "name": "Beirut Platter",
+        "description": "Hommos, mutabal, tabbouleh, shawarma, kibbeh lahme and sambousek lahme",
+        "price": null
+      }
+    ]
+  },
+  {
+    "category": "Wraps",
+    "note": "Make it a meal deal with chips and a selected drink for +£2.50. Meal deal every day until 5:00pm.",
+    "items": [
+      {
+        "name": "Chicken Shawarma Wrap",
+        "description": "Marinated chicken shawarma in Lebanese flatbread",
+        "price": 5.0,
+        "meal": 7.5,
+        "popular": true
+      },
+      {
+        "name": "Shish Taouk Wrap",
+        "description": "Grilled chicken breast",
+        "price": 6.5,
+        "meal": 9
+      },
+      {
+        "name": "Lahem Kofta Wrap",
+        "description": "Minced lamb with finely chopped onion",
+        "price": 6.5,
+        "meal": 9
+      },
+      {
+        "name": "Lahem Meshwi Wrap",
+        "description": "Grilled lamb cubes",
+        "price": 6.5,
+        "meal": 9
+      },
+      {
+        "name": "Chicken Liver Wrap",
+        "description": "Pan-cooked chicken liver",
+        "price": 6.5,
+        "meal": 9
+      },
+      {
+        "name": "Soujouk Wrap",
+        "description": "Spicy sausage",
+        "price": 6.5,
+        "meal": 9,
+        "spicy": true
+      },
+      {
+        "name": "Falafel Wrap",
+        "description": "Crispy falafel",
+        "price": 6.5,
+        "meal": 9,
+        "vegetarian": true
+      },
+      {
+        "name": "Halloumi Cheese Wrap",
+        "description": "Grilled halloumi",
+        "price": 7.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Falafel & Halloumi Wrap",
+        "description": "Falafel with grilled halloumi",
+        "price": 6.0,
+        "meal": 8.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Batata Harra Wrap",
+        "description": "Spicy potatoes",
+        "price": 5.0,
+        "meal": 7.5,
+        "vegetarian": true,
+        "spicy": true
+      },
+      {
+        "name": "Extra Salad",
+        "description": "",
+        "price": 0.8,
+        "vegetarian": true
+      },
+      {
+        "name": "Extra Sauce",
+        "description": "",
+        "price": 0.8,
+        "vegetarian": true
+      }
+    ]
+  },
+  {
+    "category": "Baity Super Wraps",
+    "note": "XL super sandwich served with salad, hummus or moutabal dip, chips, sauces and a selected drink.",
+    "items": [
+      {
+        "name": "Super Chicken Shawarma",
+        "description": "",
+        "price": 12
+      },
+      {
+        "name": "Super Shish Taouk",
+        "description": "",
+        "price": 13
+      },
+      {
+        "name": "Super Lahem Kofta",
+        "description": "",
+        "price": 13
+      },
+      {
+        "name": "Super Falafel",
+        "description": "",
+        "price": 12,
+        "vegetarian": true
+      },
+      {
+        "name": "Super Halloumi Cheese",
+        "description": "",
+        "price": 13,
+        "vegetarian": true
+      }
+    ]
+  },
+  {
+    "category": "Burgers",
+    "note": "Make it a meal deal with chips and a selected drink for +£2.50.",
+    "items": [
+      {
+        "name": "Halloumi Cheese Burger",
+        "description": "",
+        "price": 6.0,
+        "meal": 8.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Beef Burger",
+        "description": "",
+        "price": 6.0,
+        "meal": 8.5
+      },
+      {
+        "name": "Chicken Burger",
+        "description": "",
+        "price": 6.0,
+        "meal": 8.5
+      },
+      {
+        "name": "Hash Brown Burger",
+        "description": "",
+        "price": 6.0,
+        "meal": 8.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Burger",
+        "description": "",
+        "price": 5.0
+      }
+    ]
+  },
+  {
+    "category": "Mains",
+    "note": "Served with rice or chips, garnished salad and sauce.",
+    "items": [
+      {
+        "name": "Mixed Grill",
+        "description": "Grilled skewers of seasoned minced lamb, marinated lamb cubes and chicken breast",
+        "price": 16.99,
+        "popular": true
+      },
+      {
+        "name": "Lahem Meshwe",
+        "description": "2 grilled marinated lamb cube skewers",
+        "price": 14.49
+      },
+      {
+        "name": "Kofta Meshwe",
+        "description": "2 grilled skewers of seasoned minced lamb with finely chopped onion",
+        "price": 14.49
+      },
+      {
+        "name": "Chicken Shawarma Plate",
+        "description": "Roasted thin slices of marinated chicken",
+        "price": 13.5
+      },
+      {
+        "name": "Shish Taouk Plate",
+        "description": "2 grilled chicken breast skewers",
+        "price": 14.5
+      },
+      {
+        "name": "Jawaneh Meshwe",
+        "description": "2 grilled marinated chicken wing skewers",
+        "price": 13.99
+      },
+      {
+        "name": "Farouj Meshwe",
+        "description": "Grilled 1.4 kg boneless whole chicken",
+        "price": 16.99
+      },
+      {
+        "name": "Farouj Meshwe (Half)",
+        "description": "Grilled boneless half of a 1.4 kg chicken",
+        "price": 12.5
+      },
+      {
+        "name": "Grilled Seabass",
+        "description": "Whole grilled seabass",
+        "price": 16.99
+      }
+    ]
+  },
+  {
+    "category": "Family Mixed Grill",
+    "items": [
+      {
+        "name": "Family Mixed Grill Set A",
+        "description": "9 skewers: marinated lamb meshwi, kofta and shish taouk (3 of each) with grilled tomato and onion. Served with rice, chips, sauces, flatbread and garnished salad",
+        "price": 49
+      },
+      {
+        "name": "Family Mixed Grill Set B",
+        "description": "8 skewers: lamb meshwi, kofta, shish taouk and jawaneh (2 of each), chicken shawarma, grilled tomato and onion, fattoush salad, hommos and moutabal. Served with rice, chips, sauces, flatbread and garnished salad",
+        "price": 69.5
+      }
+    ]
+  },
+  {
+    "category": "Manaeesh",
+    "note": "Traditional Lebanese breakfast flatbread pizza.",
+    "items": [
+      {
+        "name": "Zaatar",
+        "description": "Wild thyme, sumac, sesame and olive oil",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Sabanekh",
+        "description": "Spinach",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Banadoura & Bassal",
+        "description": "Tomato and onion",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Jibne & Zaatar",
+        "description": "Cheese and zaatar",
+        "price": 3.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Muhamara",
+        "description": "Red pepper and walnut paste",
+        "price": 2.5,
+        "vegetarian": true,
+        "spicy": true
+      },
+      {
+        "name": "Lahem Bel Ajeen",
+        "description": "Spiced minced meat",
+        "price": 2.5
+      },
+      {
+        "name": "Jibne",
+        "description": "Cheese",
+        "price": 3.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Kishik",
+        "description": "Fermented yoghurt and bulgur",
+        "price": 3.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Zaatar Extra",
+        "description": "Extra zaatar",
+        "price": 3.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Lahem Kofta",
+        "description": "Minced lamb kofta",
+        "price": 4.5
+      },
+      {
+        "name": "Sabanekh & Jibne",
+        "description": "Spinach and cheese",
+        "price": 4.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Muhamara & Jibne",
+        "description": "Red pepper paste and cheese",
+        "price": 4.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Lahem Baajen & Jibne",
+        "description": "Spiced minced meat and cheese",
+        "price": 4.0
+      },
+      {
+        "name": "Pepperoni & Jibne",
+        "description": "Pepperoni and cheese",
+        "price": 4.0
+      },
+      {
+        "name": "Halloumi Cheese & Black Olives",
+        "description": "",
+        "price": 4.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Sojouk & Jibne",
+        "description": "Spicy sausage and cheese",
+        "price": 5.0,
+        "spicy": true
+      },
+      {
+        "name": "Margherita",
+        "description": "Tomato and cheese",
+        "price": 5.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Lahem Kofta & Jibne",
+        "description": "Minced lamb kofta and cheese",
+        "price": 6.0
+      },
+      {
+        "name": "Chicken Shawarma & Cheese",
+        "description": "",
+        "price": 6.0
+      },
+      {
+        "name": "Shish Taaouk",
+        "description": "Grilled chicken",
+        "price": 6.0
+      }
+    ]
+  },
+  {
+    "category": "Sides",
+    "items": [
+      {
+        "name": "French Fries",
+        "description": "",
+        "price": 3.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Lebanese Flat Bread",
+        "description": "",
+        "price": 1.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Vermicelli Rice",
+        "description": "Rice with toasted vermicelli",
+        "price": 3.99,
+        "vegetarian": true
+      }
+    ]
+  },
+  {
+    "category": "Sauces",
+    "items": [
+      {
+        "name": "Garlic Sauce (Small)",
+        "description": "",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Garlic Sauce (Large)",
+        "description": "",
+        "price": 5.0,
+        "vegetarian": true
+      },
+      {
+        "name": "Chilli Sauce (Small)",
+        "description": "",
+        "price": 2.5,
+        "vegetarian": true,
+        "spicy": true
+      },
+      {
+        "name": "Chilli Sauce (Large)",
+        "description": "",
+        "price": 5.0,
+        "vegetarian": true,
+        "spicy": true
+      }
+    ]
+  },
+  {
+    "category": "Fresh Juice",
+    "items": [
+      {
+        "name": "Orange",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Carrot",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Apple",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Lemonade",
+        "description": "",
+        "price": null,
+        "vegetarian": true
+      }
+    ]
+  },
+  {
+    "category": "Milkshakes",
+    "items": [
+      {
+        "name": "Banana",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Mango",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Strawberry",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Chocolate",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Twix",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Snickers",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Vanilla",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Oreo",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Kinder Bueno",
+        "description": "",
+        "price": 4.5,
+        "vegetarian": true
+      }
+    ]
+  },
+  {
+    "category": "Hot Drinks",
+    "items": [
+      {
+        "name": "Espresso",
+        "description": "",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Double Espresso",
+        "description": "",
+        "price": 3,
+        "vegetarian": true
+      },
+      {
+        "name": "Americano",
+        "description": "",
+        "price": 3,
+        "vegetarian": true
+      },
+      {
+        "name": "Café Latte",
+        "description": "",
+        "price": 3,
+        "vegetarian": true
+      },
+      {
+        "name": "Flat White",
+        "description": "",
+        "price": 3,
+        "vegetarian": true
+      },
+      {
+        "name": "Cappuccino",
+        "description": "",
+        "price": 3,
+        "vegetarian": true
+      },
+      {
+        "name": "Macchiato",
+        "description": "",
+        "price": 3,
+        "vegetarian": true
+      },
+      {
+        "name": "Mocha",
+        "description": "",
+        "price": 3,
+        "vegetarian": true
+      },
+      {
+        "name": "Iced Coffee",
+        "description": "",
+        "price": 3,
+        "vegetarian": true
+      },
+      {
+        "name": "Lebanese Coffee (for 2)",
+        "description": "",
+        "price": 6,
+        "vegetarian": true
+      },
+      {
+        "name": "Hot Chocolate",
+        "description": "",
+        "price": 3.2,
+        "vegetarian": true
+      },
+      {
+        "name": "Black Tea",
+        "description": "",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Milk Tea",
+        "description": "",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Mint Tea",
+        "description": "",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Pot of Tea (for 1)",
+        "description": "",
+        "price": 3,
+        "vegetarian": true
+      },
+      {
+        "name": "Pot of Tea (for 2–4)",
+        "description": "",
+        "price": 6,
+        "vegetarian": true
+      },
+      {
+        "name": "Honey Citron Tea",
+        "description": "",
+        "price": 3,
+        "vegetarian": true
+      }
+    ]
+  },
+  {
+    "category": "Soft Drinks",
+    "items": [
+      {
+        "name": "Soft Drink (Can)",
+        "description": "",
+        "price": 2,
+        "vegetarian": true
+      },
+      {
+        "name": "Laban Ayran",
+        "description": "",
+        "price": 1.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Flavoured Malt Drink",
+        "description": "",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Bottled Juice",
+        "description": "",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Lipton Ice Tea",
+        "description": "",
+        "price": 2,
+        "vegetarian": true
+      },
+      {
+        "name": "Red Bull",
+        "description": "",
+        "price": 2.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Sparkling Water",
+        "description": "",
+        "price": 2,
+        "vegetarian": true
+      },
+      {
+        "name": "Still Water (Small)",
+        "description": "",
+        "price": 1.5,
+        "vegetarian": true
+      },
+      {
+        "name": "Still Water (Large)",
+        "description": "",
+        "price": 3.5,
+        "vegetarian": true
+      }
+    ]
+  }
 ]

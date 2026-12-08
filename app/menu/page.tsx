@@ -57,6 +57,7 @@ export default async function MenuPage() {
                     <section key={section.category} id={slug(section.category)} className="scroll-mt-36 pt-14">
                         <h2 className="text-3xl font-bold text-cedar">{section.category}</h2>
                         <div className="mt-3 h-1 w-16 rounded bg-gold" />
+                        {section.note && <p className="mt-4 text-sm text-ink/70">{section.note}</p>}
 
                         <div className="mt-8 grid gap-5 md:grid-cols-2">
                             {section.items.map((item) => (
@@ -83,9 +84,16 @@ export default async function MenuPage() {
                                         <div>
                                             <div className="flex items-start justify-between gap-3">
                                                 <h3 className="text-lg font-semibold leading-tight">{item.name}</h3>
-                                                <span className="shrink-0 font-semibold text-spice">
-                                                    {CURRENCY}
-                                                    {item.price.toFixed(2)}
+                                                <span className="shrink-0 text-right">
+                                                    <span className="block font-semibold text-spice">
+                                                        {item.price != null ? `${CURRENCY}${item.price.toFixed(2)}` : "Ask in store"}
+                                                    </span>
+                                                    {item.meal != null && (
+                                                        <span className="block text-xs text-ink/60">
+                                                            Meal {CURRENCY}
+                                                            {item.meal.toFixed(2)}
+                                                        </span>
+                                                    )}
                                                 </span>
                                             </div>
                                             {item.nameAr && (
@@ -93,9 +101,11 @@ export default async function MenuPage() {
                                                     {item.nameAr}
                                                 </p>
                                             )}
-                                            <p className="mt-2 line-clamp-3 text-sm text-ink/70">
-                                                {item.description}
-                                            </p>
+                                            {item.description && (
+                                                <p className="mt-2 line-clamp-3 text-sm text-ink/70">
+                                                    {item.description}
+                                                </p>
+                                            )}
                                         </div>
 
                                         {(item.popular || item.vegetarian || item.spicy) && (
@@ -123,6 +133,10 @@ export default async function MenuPage() {
                         </div>
                     </section>
                 ))}
+
+                <p className="mt-16 text-center text-sm text-ink/60">
+                    A discretionary 10% service charge will be added to the bill.
+                </p>
             </div>
         </main>
     );

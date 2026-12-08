@@ -15,7 +15,10 @@ const highlights = [
 
 export default async function Home() {
   const menu = await getMenu();
-  const featured = menu.flatMap((s) => s.items).slice(0, 3);
+  const all = menu.flatMap((s) => s.items);
+  // Popular dishes first, preferring ones with a photo.
+  const rank = (i: (typeof all)[number]) => (i.popular ? 0 : 2) + (i.imageKey ? 0 : 1);
+  const featured = [...all].sort((a, b) => rank(a) - rank(b)).slice(0, 3);
 
   return (
     <main className="bg-cream text-ink">
@@ -77,10 +80,12 @@ export default async function Home() {
                   <div className="p-6">
                     <div className="flex items-start justify-between gap-3">
                       <h3 className="text-xl font-semibold">{item.name}</h3>
-                      <span className="font-semibold text-spice">
-                        {CURRENCY}
-                        {item.price.toFixed(2)}
-                      </span>
+                      {item.price != null && (
+                        <span className="font-semibold text-spice">
+                          {CURRENCY}
+                          {item.price.toFixed(2)}
+                        </span>
+                      )}
                     </div>
                     <p className="mt-2 text-sm text-ink/70">{item.description}</p>
                   </div>
