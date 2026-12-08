@@ -33,7 +33,7 @@ export async function POST(request: Request) {
         );
     } catch (err) {
         console.error("Admin: photo upload failed", err);
-        return Response.json({ error: "Upload failed. Check the site has permission to write to S3." }, { status: 500 });
+        return Response.json({ error: `Upload failed. Check the site has permission to write to S3. (${(err as Error).name}: ${(err as Error).message})` }, { status: 500 });
     }
     return Response.json({ ok: true, key });
 }

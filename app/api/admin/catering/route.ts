@@ -20,7 +20,7 @@ export async function GET(request: Request) {
         return Response.json({ requests: items });
     } catch (err) {
         console.error("Admin: could not read catering requests", err);
-        return Response.json({ error: "Could not load catering requests." }, { status: 500 });
+        return Response.json({ error: `Could not load catering requests. (${(err as Error).name}: ${(err as Error).message})` }, { status: 500 });
     }
 }
 
@@ -44,7 +44,7 @@ export async function PATCH(request: Request) {
         return Response.json({ ok: true });
     } catch (err) {
         console.error("Admin: could not update catering request", err);
-        return Response.json({ error: "Could not update." }, { status: 500 });
+        return Response.json({ error: `Could not update. (${(err as Error).name}: ${(err as Error).message})` }, { status: 500 });
     }
 }
 
@@ -58,6 +58,6 @@ export async function DELETE(request: Request) {
         return Response.json({ ok: true });
     } catch (err) {
         console.error("Admin: could not delete catering request", err);
-        return Response.json({ error: "Could not delete." }, { status: 500 });
+        return Response.json({ error: `Could not delete. (${(err as Error).name}: ${(err as Error).message})` }, { status: 500 });
     }
 }

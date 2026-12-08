@@ -51,6 +51,6 @@ export async function PUT(request: Request) {
         return Response.json({ ok: true });
     } catch (err) {
         console.error("Admin: could not save categories", err);
-        return Response.json({ error: "Could not save categories." }, { status: 500 });
+        return Response.json({ error: `Could not save categories. (${(err as Error).name}: ${(err as Error).message})` }, { status: 500 });
     }
 }

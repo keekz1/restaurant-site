@@ -63,7 +63,7 @@ export async function PUT(request: Request) {
         await db.send(new PutCommand({ TableName: MENU_TABLE, Item: item }));
     } catch (err) {
         console.error("Admin: could not save menu item", err);
-        return Response.json({ error: "Could not save. Check the site has permission to write to DynamoDB." }, { status: 500 });
+        return Response.json({ error: `Could not save. Check the site has permission to write to DynamoDB. (${(err as Error).name}: ${(err as Error).message})` }, { status: 500 });
     }
     return Response.json({ ok: true, item });
 }
@@ -88,7 +88,7 @@ export async function DELETE(request: Request) {
         }
     } catch (err) {
         console.error("Admin: could not delete menu item", err);
-        return Response.json({ error: "Could not delete." }, { status: 500 });
+        return Response.json({ error: `Could not delete. (${(err as Error).name}: ${(err as Error).message})` }, { status: 500 });
     }
     return Response.json({ ok: true });
 }

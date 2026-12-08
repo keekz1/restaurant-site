@@ -37,7 +37,7 @@ export async function PUT(request: Request) {
         await db.send(new PutCommand({ TableName: MENU_TABLE, Item: { id: RESTAURANT_ID, ...info } }));
     } catch (err) {
         console.error("Admin: could not save restaurant info", err);
-        return Response.json({ error: "Could not save." }, { status: 500 });
+        return Response.json({ error: `Could not save. (${(err as Error).name}: ${(err as Error).message})` }, { status: 500 });
     }
     return Response.json({ ok: true, restaurant: info });
 }
