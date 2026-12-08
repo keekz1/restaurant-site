@@ -17,11 +17,7 @@ Logged-in admins can:
    - `ADMIN_PASSWORD`: the admin password (at least 8 characters).
    - `ADMIN_SECRET`: any long random text (signs the login cookie).
 
-2. **Make the variables available to the server.** Amplify only passes environment variables to the build, so add this line to the build commands (Amplify → *Hosting → Build settings → Edit*), before `npm run build`:
-
-   ```yaml
-   - env | grep -e ADMIN_PASSWORD -e ADMIN_SECRET >> .env.production
-   ```
+2. **Make the variables available to the server.** Amplify only passes environment variables to the build. `amplify.yml` in this repo copies `ADMIN_PASSWORD` and `ADMIN_SECRET` into `.env.production` during the build, so the running site can read them. (A repo `amplify.yml` takes priority over the build settings in the Amplify console.)
 
 3. **Permissions.** The Amplify compute role (the IAM role the site runs as) needs:
 

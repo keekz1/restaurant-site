@@ -1,0 +1,20 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - npm ci --cache .npm --prefer-offline
+    build:
+      commands:
+        # Amplify environment variables only exist during the build. Copy the admin
+        # ones into .env.production so the running site (the /admin page) can read them.
+        - env | grep -e ADMIN_PASSWORD -e ADMIN_SECRET >> .env.production || true
+        - npm run build
+  artifacts:
+    baseDirectory: .next
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - .next/cache/**/*
+      - .npm/**/*
