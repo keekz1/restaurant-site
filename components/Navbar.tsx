@@ -4,6 +4,7 @@ import Brand from "./Brand";
 const links = [
     { href: "/menu", label: "Menu" },
     { href: "/catering", label: "Catering" },
+    { href: "/allergens", label: "Allergens" },
     { href: "/contact", label: "Contact" },
 ];
 
@@ -16,7 +17,7 @@ export default function Navbar() {
                 </Link>
                 <div className="flex items-center gap-5 text-sm md:gap-8">
                     {links.map((l) => (
-                        <Link key={l.href} href={l.href} className="text-ink/80 transition hover:text-cedar">
+                        <Link key={l.href} href={l.href} className={`text-ink/80 transition hover:text-cedar ${l.href === "/allergens" ? "hidden sm:inline" : ""}`}>
                             {l.label}
                         </Link>
                     ))}

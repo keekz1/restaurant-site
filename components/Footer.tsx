@@ -1,3 +1,4 @@
+import Link from "next/link";
 import info from "@/data/restaurant.json";
 
 export default function Footer() {
@@ -7,6 +8,11 @@ export default function Footer() {
             <p className="mt-3">{info.address}</p>
             <p className="mt-1">
                 {info.phone} · {info.email}
+            </p>
+            <p className="mt-4">
+                <Link href="/allergens" className="underline hover:text-gold">
+                    Allergen information
+                </Link>
             </p>
             <p className="mt-8 text-xs text-cream/50">
                 © {new Date().getFullYear()} {info.name}. All rights reserved.

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { getMenu } from "@/lib/menu";
 
 export const dynamic = "force-dynamic";
@@ -27,6 +28,12 @@ export default async function MenuPage() {
                 <p className="mx-auto mt-4 max-w-xl text-cream/80">
                     Fresh, home-style Lebanese food made to share.
                 </p>
+                <Link
+                    href="/allergens"
+                    className="mt-6 inline-block rounded-full border border-cream/40 px-5 py-2 text-sm transition hover:bg-cream/10"
+                >
+                    Allergy? See our allergen guide
+                </Link>
             </section>
 
             {/* Sticky category bar */}
