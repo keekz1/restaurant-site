@@ -79,10 +79,27 @@ export function mergeMenu(
       continue;
     }
     if (override.deleted) continue;
-    const merged: MenuItem = { ...b, ...defined(override), id: override.id, baseId: b.id } as MenuItem;
-    // Explicit nulls/empties from the admin (e.g. clearing a photo or meal price) must win.
-    for (const key of ["imageKey", "meal", "nameAr", "allergenNote", "description", "price", "allergens", "mayContain"] as const) {
-      if (key in override) (merged as Record<string, unknown>)[key] = override[key] ?? (key === "price" ? null : undefined);
+    let merged: MenuItem;
+    if (override.baseId) {
+      // Saved from the admin page: the admin's version wins completely.
+      merged = { ...b, ...defined(override), id: override.id, baseId: b.id } as MenuItem;
+      // Explicit nulls/empties from the admin (e.g. clearing a photo or meal price) must win.
+      for (const key of ["imageKey", "meal", "nameAr", "allergenNote", "description", "price", "allergens", "mayContain"] as const) {
+        if (key in override) (merged as Record<string, unknown>)[key] = override[key] ?? (key === "price" ? null : undefined);
+      }
+    } else {
+      // Added by hand in the AWS console (before the printed menu existed): only take its photo,
+      // Arabic name, description and a real price. The printed menu's name, price and visibility stay.
+      const price = Number(override.price);
+      merged = {
+        ...b,
+        id: override.id,
+        baseId: b.id,
+        imageKey: override.imageKey || b.imageKey,
+        nameAr: override.nameAr || b.nameAr,
+        description: override.description || b.description,
+        price: b.price ?? (Number.isFinite(price) && price > 0 ? price : null),
+      };
     }
     const section = sectionFor(merged.category);
     section.items.push({ ...merged, category: section.category });
