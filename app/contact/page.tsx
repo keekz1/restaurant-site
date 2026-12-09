@@ -31,11 +31,13 @@ export default async function ContactPage() {
                                 {info.phone}
                             </a>
                         </p>
-                        <p className="break-words">
-                            <a href={`mailto:${info.email}`} className="font-medium text-cedar hover:text-cedar-dark">
-                                {info.email}
-                            </a>
-                        </p>
+                        {info.email && (
+                            <p className="break-words">
+                                <a href={`mailto:${info.email}`} className="font-medium text-cedar hover:text-cedar-dark">
+                                    {info.email}
+                                </a>
+                            </p>
+                        )}
                     </div>
                     <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                         <a

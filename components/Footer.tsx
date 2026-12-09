@@ -9,8 +9,12 @@ export default async function Footer() {
             <p className="mt-3">{info.address}</p>
             <p className="mt-1 flex flex-col gap-1 sm:block">
                 <a href={`tel:${info.phone}`} className="hover:text-gold">{info.phone}</a>
-                <span className="hidden sm:inline"> · </span>
-                <a href={`mailto:${info.email}`} className="break-words hover:text-gold">{info.email}</a>
+                {info.email && (
+                    <>
+                        <span className="hidden sm:inline"> · </span>
+                        <a href={`mailto:${info.email}`} className="break-words hover:text-gold">{info.email}</a>
+                    </>
+                )}
             </p>
             <p className="mt-4">
                 <Link href="/allergens" className="underline hover:text-gold">
