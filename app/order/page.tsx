@@ -1,17 +1,24 @@
 import Link from "next/link";
+import PageHeader from "@/components/PageHeader";
 
 export default function OrderPage() {
     return (
-        <main className="min-h-screen bg-neutral-950 text-white px-6 py-40 text-center">
-            <h1 className="text-5xl md:text-6xl font-bold">Order Online</h1>
-            <p className="mt-6 text-neutral-400">
+        <main className="min-h-screen bg-cream text-ink">
+            <PageHeader eyebrow="Takeaway & Delivery" title="Order Online">
                 Online ordering is coming soon. In the meantime, call us or request catering.
-            </p>
-            <div className="mt-10 flex flex-wrap justify-center gap-4">
-                <Link href="/menu" className="rounded-full bg-amber-400 px-8 py-3 font-semibold text-black hover:bg-amber-300 transition">
+            </PageHeader>
+
+            <div className="mx-auto flex max-w-xs flex-col gap-3 px-6 py-12 sm:max-w-none sm:flex-row sm:justify-center sm:gap-4 md:py-16">
+                <Link
+                    href="/menu"
+                    className="rounded-full bg-spice px-8 py-3 text-center font-semibold text-white transition hover:bg-spice-dark"
+                >
                     View Menu
                 </Link>
-                <Link href="/contact" className="rounded-full border border-white/30 px-8 py-3 hover:bg-white/10 transition">
+                <Link
+                    href="/contact"
+                    className="rounded-full border border-ink/20 px-8 py-3 text-center text-ink transition hover:border-cedar hover:text-cedar"
+                >
                     Contact us
                 </Link>
             </div>

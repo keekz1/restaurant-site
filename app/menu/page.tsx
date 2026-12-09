@@ -22,9 +22,9 @@ export default async function MenuPage() {
     return (
         <main className="min-h-screen bg-cream text-ink">
             {/* Header */}
-            <section className="bg-gradient-to-b from-cedar to-cedar-dark px-6 pb-14 pt-36 text-center text-cream">
+            <section className="bg-gradient-to-b from-cedar to-cedar-dark px-6 pb-10 pt-28 text-center text-cream md:pb-14 md:pt-36">
                 <p className="text-sm uppercase tracking-[0.3em] text-gold">Lebanese Kitchen</p>
-                <h1 className="mt-4 text-5xl font-bold md:text-6xl">Our Menu</h1>
+                <h1 className="mt-4 text-4xl font-bold sm:text-5xl md:text-6xl">Our Menu</h1>
                 <p className="mx-auto mt-4 max-w-xl text-cream/80">
                     Fresh, home-style Lebanese food made to share.
                 </p>
@@ -38,7 +38,7 @@ export default async function MenuPage() {
 
             {/* Sticky category bar */}
             <nav className="sticky top-[73px] z-40 border-b border-ink/10 bg-cream/95 backdrop-blur">
-                <div className="mx-auto flex max-w-5xl gap-3 overflow-x-auto px-6 py-3">
+                <div className="no-scrollbar mx-auto flex max-w-5xl gap-2 overflow-x-auto px-4 py-3 sm:gap-3 sm:px-6">
                     {menu.map((s) => (
                         <a
                             key={s.category}
@@ -52,18 +52,18 @@ export default async function MenuPage() {
             </nav>
 
             {/* Sections */}
-            <div className="mx-auto max-w-5xl px-6 pb-24">
+            <div className="mx-auto max-w-5xl px-4 pb-16 sm:px-6 md:pb-24">
                 {menu.map((section) => (
-                    <section key={section.category} id={slug(section.category)} className="scroll-mt-36 pt-14">
-                        <h2 className="text-3xl font-bold text-cedar">{section.category}</h2>
+                    <section key={section.category} id={slug(section.category)} className="scroll-mt-32 pt-10 md:scroll-mt-36 md:pt-14">
+                        <h2 className="text-2xl font-bold text-cedar sm:text-3xl">{section.category}</h2>
                         <div className="mt-3 h-1 w-16 rounded bg-gold" />
                         {section.note && <p className="mt-4 text-sm text-ink/70">{section.note}</p>}
 
-                        <div className="mt-8 grid gap-5 md:grid-cols-2">
+                        <div className="mt-6 grid gap-3 sm:gap-5 md:mt-8 md:grid-cols-2">
                             {section.items.map((item) => (
                                 <article
                                     key={item.id}
-                                    className="flex gap-4 rounded-2xl border border-ink/10 bg-white p-3 shadow-sm"
+                                    className="flex gap-3 rounded-2xl border border-ink/10 bg-white p-3 shadow-sm sm:gap-4"
                                 >
                                     {/* Photo, or a letter tile if there is no photo */}
                                     {item.imageKey ? (
@@ -71,10 +71,10 @@ export default async function MenuPage() {
                                         <img
                                             src={`/api/menu-image?key=${encodeURIComponent(item.imageKey)}`}
                                             alt={item.name}
-                                            className="h-28 w-28 shrink-0 rounded-xl object-cover"
+                                            className="h-20 w-20 shrink-0 rounded-xl object-cover sm:h-28 sm:w-28"
                                         />
                                     ) : (
-                                        <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-xl bg-cream text-3xl font-bold text-cedar/60">
+                                        <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-xl bg-cream text-2xl font-bold text-cedar/60 sm:h-28 sm:w-28 sm:text-3xl">
                                             {item.name.charAt(0)}
                                         </div>
                                     )}
@@ -82,14 +82,14 @@ export default async function MenuPage() {
                                     {/* Text */}
                                     <div className="flex min-w-0 flex-1 flex-col justify-between py-1">
                                         <div>
-                                            <div className="flex items-start justify-between gap-3">
-                                                <h3 className="text-lg font-semibold leading-tight">{item.name}</h3>
+                                            <div className="flex items-start justify-between gap-2 sm:gap-3">
+                                                <h3 className="text-base font-semibold leading-tight sm:text-lg">{item.name}</h3>
                                                 <span className="shrink-0 text-right">
-                                                    <span className="block font-semibold text-spice">
+                                                    <span className="block whitespace-nowrap font-semibold text-spice">
                                                         {item.price != null ? `${CURRENCY}${item.price.toFixed(2)}` : "Ask in store"}
                                                     </span>
                                                     {item.meal != null && (
-                                                        <span className="block text-xs text-ink/60">
+                                                        <span className="block whitespace-nowrap text-xs text-ink/60">
                                                             Meal {CURRENCY}
                                                             {item.meal.toFixed(2)}
                                                         </span>
@@ -102,14 +102,14 @@ export default async function MenuPage() {
                                                 </p>
                                             )}
                                             {item.description && (
-                                                <p className="mt-2 line-clamp-3 text-sm text-ink/70">
+                                                <p className="mt-1.5 line-clamp-3 text-sm text-ink/70 sm:mt-2">
                                                     {item.description}
                                                 </p>
                                             )}
                                         </div>
 
                                         {(item.popular || item.vegetarian || item.spicy) && (
-                                            <div className="mt-3 flex flex-wrap gap-2 text-xs">
+                                            <div className="mt-2 flex flex-wrap gap-1.5 text-xs sm:mt-3 sm:gap-2">
                                                 {item.popular && (
                                                     <span className="rounded-full bg-gold/25 px-2 py-0.5 font-medium text-cedar-dark">
                                                         Popular

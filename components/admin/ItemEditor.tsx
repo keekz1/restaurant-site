@@ -85,8 +85,8 @@ export default function ItemEditor({ item, categories, isNew, onClose, onSaved, 
     }
 
     return (
-        <div className="fixed inset-0 z-[60] flex items-start justify-center overflow-y-auto bg-ink/50 p-4 md:p-10">
-            <div className="w-full max-w-3xl rounded-2xl bg-cream p-6 shadow-xl">
+        <div className="fixed inset-0 z-[60] flex items-start justify-center overflow-y-auto bg-ink/50 p-2 sm:p-4 md:p-10">
+            <div className="w-full max-w-3xl rounded-2xl bg-cream p-4 shadow-xl sm:p-6">
                 <div className="flex items-center justify-between gap-4">
                     <h2 className="text-2xl font-bold text-cedar">{isNew ? "Add menu item" : `Edit ${item.name}`}</h2>
                     <button onClick={onClose} className="text-2xl leading-none text-ink/50 hover:text-ink" aria-label="Close">

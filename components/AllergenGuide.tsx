@@ -22,8 +22,8 @@ export default function AllergenGuide({ sections }: { sections: MenuSection[] })
     return (
         <>
             {/* Allergen filter */}
-            <section className="mx-auto max-w-5xl px-6 pt-10">
-                <div className="rounded-2xl border border-ink/10 bg-white p-5 shadow-sm md:p-6">
+            <section className="mx-auto max-w-5xl px-4 pt-6 sm:px-6 md:pt-10">
+                <div className="rounded-2xl border border-ink/10 bg-white p-4 shadow-sm sm:p-5 md:p-6">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                         <h2 className="text-lg font-semibold text-cedar">I need to avoid…</h2>
                         {avoid.length > 0 && (
@@ -75,7 +75,7 @@ export default function AllergenGuide({ sections }: { sections: MenuSection[] })
 
             {/* Sticky category bar */}
             <nav className="sticky top-[73px] z-40 mt-8 border-y border-ink/10 bg-cream/95 backdrop-blur">
-                <div className="mx-auto flex max-w-5xl gap-3 overflow-x-auto px-6 py-3">
+                <div className="no-scrollbar mx-auto flex max-w-5xl gap-2 overflow-x-auto px-4 py-3 sm:gap-3 sm:px-6">
                     {sections.map((s) => (
                         <a
                             key={s.category}
@@ -89,10 +89,10 @@ export default function AllergenGuide({ sections }: { sections: MenuSection[] })
             </nav>
 
             {/* Sections */}
-            <div className="mx-auto max-w-5xl px-6 pb-24">
+            <div className="mx-auto max-w-5xl px-4 pb-16 sm:px-6 md:pb-24">
                 {sections.map((section) => (
-                    <section key={section.category} id={slug(section.category)} className="scroll-mt-36 pt-14">
-                        <h2 className="text-3xl font-bold text-cedar">{section.category}</h2>
+                    <section key={section.category} id={slug(section.category)} className="scroll-mt-32 pt-10 md:scroll-mt-36 md:pt-14">
+                        <h2 className="text-2xl font-bold text-cedar sm:text-3xl">{section.category}</h2>
                         <div className="mt-3 h-1 w-16 rounded bg-gold" />
                         {section.allergenNote && <p className="mt-4 text-sm text-ink/70">{section.allergenNote}</p>}
 

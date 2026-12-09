@@ -1,46 +1,59 @@
 import { getRestaurant } from "@/lib/restaurant";
+import PageHeader from "@/components/PageHeader";
 
 export const dynamic = "force-dynamic";
 
 export default async function ContactPage() {
     const info = await getRestaurant();
     return (
-        <main className="min-h-screen bg-neutral-950 text-white px-6 py-32">
-            <div className="mx-auto max-w-3xl">
-                <h1 className="text-5xl md:text-6xl font-bold text-center">Visit Us</h1>
+        <main className="min-h-screen bg-cream text-ink">
+            <PageHeader eyebrow="Come and eat with us" title="Visit Us" />
 
-                <div className="mt-16 grid gap-12 md:grid-cols-2">
-                    <section>
-                        <h2 className="text-2xl uppercase tracking-[0.2em] text-amber-400">Opening hours</h2>
-                        <div className="mt-6 space-y-3">
-                            {info.hours.map((h) => (
-                                <div key={h.day} className="flex justify-between border-b border-white/10 pb-2">
-                                    <span>{h.day}</span>
-                                    <span className="text-neutral-400">{h.time}</span>
-                                </div>
-                            ))}
-                        </div>
-                    </section>
+            <div className="mx-auto grid max-w-4xl gap-6 px-4 pb-16 pt-8 sm:px-6 md:grid-cols-2 md:gap-8 md:pb-24 md:pt-12">
+                <section className="rounded-2xl border border-ink/10 bg-white p-5 shadow-sm sm:p-6">
+                    <h2 className="text-lg font-semibold uppercase tracking-[0.15em] text-cedar">Opening hours</h2>
+                    <div className="mt-4 divide-y divide-ink/10">
+                        {info.hours.map((h) => (
+                            <div key={h.day} className="flex justify-between gap-4 py-2.5">
+                                <span>{h.day}</span>
+                                <span className="text-right text-ink/70">{h.time}</span>
+                            </div>
+                        ))}
+                    </div>
+                </section>
 
-                    <section>
-                        <h2 className="text-2xl uppercase tracking-[0.2em] text-amber-400">Find us</h2>
-                        <p className="mt-6">{info.address}</p>
-                        <p className="mt-4">
-                            <a href={`tel:${info.phone}`} className="hover:text-amber-400">{info.phone}</a>
+                <section className="rounded-2xl border border-ink/10 bg-white p-5 shadow-sm sm:p-6">
+                    <h2 className="text-lg font-semibold uppercase tracking-[0.15em] text-cedar">Find us</h2>
+                    <p className="mt-4">{info.address}</p>
+                    <div className="mt-4 space-y-2">
+                        <p>
+                            <a href={`tel:${info.phone}`} className="font-medium text-cedar hover:text-cedar-dark">
+                                {info.phone}
+                            </a>
                         </p>
-                        <p className="mt-2">
-                            <a href={`mailto:${info.email}`} className="hover:text-amber-400">{info.email}</a>
+                        <p className="break-words">
+                            <a href={`mailto:${info.email}`} className="font-medium text-cedar hover:text-cedar-dark">
+                                {info.email}
+                            </a>
                         </p>
+                    </div>
+                    <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                         <a
                             href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(info.address)}`}
                             target="_blank"
                             rel="noreferrer"
-                            className="mt-6 inline-block rounded-full border border-white/30 px-6 py-2 hover:bg-white/10 transition"
+                            className="rounded-full bg-spice px-6 py-2.5 text-center font-semibold text-white transition hover:bg-spice-dark"
                         >
                             Open in Google Maps
                         </a>
-                    </section>
-                </div>
+                        <a
+                            href={`tel:${info.phone}`}
+                            className="rounded-full border border-ink/20 px-6 py-2.5 text-center transition hover:border-cedar hover:text-cedar sm:hidden"
+                        >
+                            Call us
+                        </a>
+                    </div>
+                </section>
             </div>
         </main>
     );

@@ -23,34 +23,34 @@ export default async function Home() {
   return (
     <main className="bg-cream text-ink">
       {/* Hero */}
-      <section className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-b from-cedar to-cedar-dark px-6 text-center text-cream">
-        <p className="fade-up text-sm uppercase tracking-[0.3em] text-gold">{info.tagline}</p>
+      <section className="flex min-h-[100svh] flex-col items-center justify-center bg-gradient-to-b from-cedar to-cedar-dark px-6 pb-16 pt-28 text-center text-cream">
+        <p className="fade-up max-w-xs text-balance text-xs uppercase tracking-[0.25em] text-gold sm:max-w-none sm:text-sm sm:tracking-[0.3em]">{info.tagline}</p>
 
         <h1
-          className="fade-up mt-6 text-6xl font-bold md:text-8xl"
+          className="fade-up mt-6 text-5xl font-bold sm:text-6xl md:text-8xl"
           style={{ animationDelay: "0.2s" }}
         >
-          <Brand iconClass="h-16 w-16 md:h-24 md:w-24" name={info.name} logo={info.logo} />
+          <Brand iconClass="h-12 w-12 sm:h-16 sm:w-16 md:h-24 md:w-24" name={info.name} logo={info.logo} />
         </h1>
 
         <div
-          className="fade-up mt-10 flex flex-wrap justify-center gap-4"
+          className="fade-up mt-10 flex w-full max-w-xs flex-col gap-3 sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center sm:gap-4"
           style={{ animationDelay: "0.6s" }}
         >
-          <Link href="/menu" className="rounded-full bg-gold px-8 py-3 font-semibold text-ink transition hover:bg-cream">
+          <Link href="/menu" className="rounded-full bg-gold px-8 py-3 text-center font-semibold text-ink transition hover:bg-cream">
             View Menu
           </Link>
-          <Link href="/order" className="rounded-full bg-spice px-8 py-3 font-semibold text-white transition hover:bg-spice-dark">
+          <Link href="/order" className="rounded-full bg-spice px-8 py-3 text-center font-semibold text-white transition hover:bg-spice-dark">
             Order Online
           </Link>
-          <Link href="/catering" className="rounded-full border border-cream/40 px-8 py-3 text-cream transition hover:bg-cream/10">
+          <Link href="/catering" className="rounded-full border border-cream/40 px-8 py-3 text-center text-cream transition hover:bg-cream/10">
             Catering
           </Link>
         </div>
       </section>
 
       {/* Highlights */}
-      <section className="mx-auto grid max-w-6xl gap-8 px-6 py-20 md:grid-cols-3">
+      <section className="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-3 md:gap-8 md:py-20">
         {highlights.map((h) => (
           <div key={h.title} className="text-center">
             <div className="mx-auto h-1 w-10 rounded bg-gold" />
@@ -62,11 +62,11 @@ export default async function Home() {
 
       {/* Favourites */}
       {featured.length > 0 && (
-        <section className="bg-white px-6 py-24">
+        <section className="bg-white px-4 py-16 sm:px-6 md:py-24">
           <div className="mx-auto max-w-6xl">
-            <h2 className="text-center text-4xl font-bold text-cedar md:text-5xl">Our Favourites</h2>
+            <h2 className="text-center text-3xl font-bold text-cedar sm:text-4xl md:text-5xl">Our Favourites</h2>
 
-            <div className="mt-14 grid gap-8 md:grid-cols-3">
+            <div className="mt-10 grid gap-6 sm:grid-cols-2 md:mt-14 md:grid-cols-3 md:gap-8">
               {featured.map((item) => (
                 <div key={item.id} className="overflow-hidden rounded-2xl border border-ink/10 bg-cream shadow-sm">
                   {item.imageKey && (
@@ -77,7 +77,7 @@ export default async function Home() {
                       className="h-48 w-full object-cover"
                     />
                   )}
-                  <div className="p-6">
+                  <div className="p-5 sm:p-6">
                     <div className="flex items-start justify-between gap-3">
                       <h3 className="text-xl font-semibold">{item.name}</h3>
                       {item.price != null && (
@@ -87,7 +87,7 @@ export default async function Home() {
                         </span>
                       )}
                     </div>
-                    <p className="mt-2 text-sm text-ink/70">{item.description}</p>
+                    {item.description && <p className="mt-2 text-sm text-ink/70">{item.description}</p>}
                   </div>
                 </div>
               ))}
@@ -103,9 +103,9 @@ export default async function Home() {
       )}
 
       {/* Catering call to action */}
-      <section className="bg-cedar px-6 py-24 text-center text-cream">
+      <section className="bg-cedar px-6 py-16 text-center text-cream md:py-24">
         <div className="mx-auto max-w-2xl">
-          <h2 className="text-4xl font-bold md:text-5xl">Planning an event?</h2>
+          <h2 className="text-3xl font-bold sm:text-4xl md:text-5xl">Planning an event?</h2>
           <p className="mt-4 text-cream/80">
             Tell us what you need and we&apos;ll send you a quote.
           </p>
